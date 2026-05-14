@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>LJ Pizzas - Cardápio Online</title>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts para tipografia moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-pizza-slice"></i> LJ Pizzas</h1>
+            <p>Sabor que aquece o coração | Delivery e Retirada</p>
+        </div>
+
+        <!-- ATALHOS DAS CATEGORIAS -->
+        <div class="category-shortcuts">
+            <button class="cat-btn" data-cat="promocoes"><i class="fas fa-tags"></i> Promoções</button>
+            <button class="cat-btn" data-cat="entradas"><i class="fas fa-utensils"></i> Entradas</button>
+            <button class="cat-btn" data-cat="salgadas"><i class="fas fa-cheese"></i> Pizzas Salgadas</button>
+            <button class="cat-btn" data-cat="doces"><i class="fas fa-candy-cane"></i> Pizzas Doces</button>
+            <button class="cat-btn" data-cat="bebidas"><i class="fas fa-wine-bottle"></i> Bebidas</button>
+            <button class="cat-btn" data-cat="combos"><i class="fas fa-hand-holding-usd"></i> Combos</button>
+            <button class="cat-btn" data-cat="sobremesas"><i class="fas fa-ice-cream"></i> Sobremesas</button>
+        </div>
+
+        <!-- CARDÁPIO DINÂMICO (via JS) -->
+        <div id="menu-container"></div>
+
+        <!-- RODAPÉ COM DADOS FICTÍCIOS E DEV -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4><i class="fas fa-fire"></i> LJ Pizzas</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua das Margueritas, 777 - Centro, São Paulo - SP</p>
+                    <p><i class="fas fa-phone-alt"></i> (11) 98765-4321</p>
+                    <p><i class="far fa-clock"></i> Terça a Domingo: 18h às 00h | Sábado até 01h</p>
+                </div>
+                <div class="footer-col">
+                    <h4><i class="fas fa-info-circle"></i> Redes & Contato</h4>
+                    <p><i class="fab fa-instagram"></i> @ljpizzas_oficial</p>
+                    <p><i class="fab fa-whatsapp"></i> (11) 97654-3210 (Peça pelo whatsapp)</p>
+                    <p><i class="fas fa-envelope"></i> contato@ljpizzas.com.br</p>
+                </div>
+                <div class="footer-col">
+                    <h4><i class="fas fa-truck"></i> Formas de Pagamento</h4>
+                    <p>Dinheiro, PIX, Cartões (Débito/Crédito)</p>
+                    <p>Entrega grátis para pedidos acima de R$ 70,00*</p>
+                </div>
+            </div>
+            <div class="dev">
+                <i class="fas fa-code"></i> Desenvolvido por <strong>LJ SYSTEM</strong> - Cardápio digital com amor e sabor 🍕
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript externo -->
+    <script src= "js/javascript.js"></script>
+</body>
+</html>
